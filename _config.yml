@@ -1,0 +1,12 @@
+title: Ciao Bella
+description: >-
+  Articles from Ciao Bella, ciaobellasamui.com.
+url: https://ciaobellakohsamui-maker.github.io
+baseurl: /ciaobellasamui-pages
+theme: minima
+permalink: /:year/:month/:day/:title/
+future: true
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+  - jekyll-feed
